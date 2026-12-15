@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amflm"
+version = "0.1.0"
+description = "Adaptive Multimodal Molecular Features Language Model for molecular property prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Shrida Kalamkar" },
+  { name = "Balaji Magar" },
+]
+keywords = [
+  "molecular-property-prediction",
+  "graph-neural-networks",
+  "cheminformatics",
+  "multimodal-learning",
+]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "pyyaml>=6.0",
+  "tqdm>=4.66",
+  "rdkit>=2023.9.1",
+  "torch>=2.2",
+  "transformers>=4.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+amflm-train = "amflm.train:main"
+amflm-eval = "amflm.evaluate:main"
+amflm-baseline = "amflm.baselines:main"
+amflm-experiments = "amflm.experiments:main"
+amflm-aggregate = "amflm.aggregate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

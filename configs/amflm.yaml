@@ -1,0 +1,53 @@
+# Reference configuration for AMFLM.
+# These are the settings this repository trains with (manuscript Section 4 / Table 3).
+# Manuscript Tables 4 and 5 remain the paper's previously reported point estimates.
+# A training run here writes a new result; it does not look up those table cells.
+
+seed: 42
+dataset: esol
+ablation: full
+device: auto
+deterministic: false
+data_dir: data
+output_dir: runs
+tasks: null
+dry_run: false
+
+split:
+  frac_train: 0.8
+  frac_valid: 0.1
+  frac_test: 0.1
+  include_chirality: false
+
+model:
+  smiles_encoder: chemberta
+  chemberta_checkpoint: DeepChem/ChemBERTa-77M-MLM
+  freeze_smiles_encoder: false
+  max_smiles_length: 256
+  tiny_hidden: 128
+  tiny_layers: 2
+  tiny_heads: 4
+  gnn_layers: 3
+  gnn_hidden: 256
+  fingerprint_radius: 2
+  fingerprint_bits: 2048
+  fingerprint_chirality: false
+  descriptor_hidden: 256
+  fusion_dim: 256
+  cross_attention_heads: 8
+  dropout: 0.1
+  use_smiles: true
+  use_graph: true
+  use_descriptor: true
+  use_adaptive_fusion: true
+  use_cross_attention: true
+
+train:
+  batch_size: 32
+  lr: 0.0001
+  smiles_lr: null
+  weight_decay: 0.00001
+  epochs: 100
+  patience: 10
+  grad_clip: null
+  num_workers: 0

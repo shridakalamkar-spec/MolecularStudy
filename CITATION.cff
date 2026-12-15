@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: Adaptive Multimodal Molecular Features Language Model (AMFLM)
+message: If you use this software, please cite the accompanying manuscript.
+type: software
+authors:
+  - family-names: Kalamkar
+    given-names: Shrida
+    affiliation: School of Engineering and Technology, DES Pune University
+  - family-names: Magar
+    given-names: Balaji
+    affiliation: School of Engineering and Technology, DES Pune University
+abstract: >-
+  Reference implementation of AMFLM, a multimodal molecular property model
+  that combines a SMILES transformer, a bond-aware message-passing network,
+  and Morgan fingerprints with adaptive gating and cross-modal attention.
+keywords:
+  - molecular property prediction
+  - graph neural networks
+  - transformers
+  - multimodal learning
+  - cheminformatics
+license: MIT
+version: 0.1.0
+date-released: "2026-12-15"

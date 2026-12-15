@@ -1,0 +1,51 @@
+# One-epoch CPU check on a real MoleculeNet set, with the tiny SMILES encoder.
+# This does not load ChemBERTa. Use it to confirm data download, splits, and the loop.
+
+seed: 42
+dataset: esol
+ablation: full
+device: cpu
+deterministic: false
+data_dir: data
+output_dir: runs
+tasks: null
+dry_run: false
+
+split:
+  frac_train: 0.8
+  frac_valid: 0.1
+  frac_test: 0.1
+  include_chirality: false
+
+model:
+  smiles_encoder: tiny
+  chemberta_checkpoint: DeepChem/ChemBERTa-77M-MLM
+  freeze_smiles_encoder: false
+  max_smiles_length: 128
+  tiny_hidden: 64
+  tiny_layers: 2
+  tiny_heads: 4
+  gnn_layers: 2
+  gnn_hidden: 64
+  fingerprint_radius: 2
+  fingerprint_bits: 2048
+  fingerprint_chirality: false
+  descriptor_hidden: 64
+  fusion_dim: 64
+  cross_attention_heads: 4
+  dropout: 0.1
+  use_smiles: true
+  use_graph: true
+  use_descriptor: true
+  use_adaptive_fusion: true
+  use_cross_attention: true
+
+train:
+  batch_size: 16
+  lr: 0.0003
+  smiles_lr: null
+  weight_decay: 0.00001
+  epochs: 1
+  patience: 1
+  grad_clip: null
+  num_workers: 0

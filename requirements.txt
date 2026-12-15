@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+tqdm>=4.66
+rdkit>=2023.9.1
+torch>=2.2
+transformers>=4.40
+pytest>=8.0
