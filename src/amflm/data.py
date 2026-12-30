@@ -389,6 +389,7 @@ def split_manifest(prepared: PreparedData, cfg: Config) -> dict:
         "valid_idx": split["valid"],
         "test_idx": split["test"],
         "smiles_sha256": prepared.smiles_hash,
+        "source_sha256": hashlib.sha256((Path(cfg.data_dir) / "raw" / SPECS[cfg.dataset].filename).read_bytes()).hexdigest() if SPECS[cfg.dataset].filename and (Path(cfg.data_dir) / "raw" / SPECS[cfg.dataset].filename).exists() else None,
         "rdkit_version": getattr(rdkit, "__version__", None),
         "note": (
             "Indices refer to the filtered table of molecules RDKit could "

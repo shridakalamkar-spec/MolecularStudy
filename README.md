@@ -295,3 +295,9 @@ tests/                      feature, split, model, and demo-train tests
 ## Citation
 
 Shrida Kalamkar and Balaji Magar, School of Engineering and Technology, DES Pune University. See `CITATION.cff`.
+
+## Reviewer revision
+See [REVIEWER_REVISION.md](REVIEWER_REVISION.md) for the new ten-seed runner,
+fingerprint CPU controls, statistical validation and explicit execution limits.
+
+Archived verified CPU results: [results/reviewer_cpu](results/reviewer_cpu/README.md).

@@ -28,6 +28,8 @@ dependencies = [
   "rdkit>=2023.9.1",
   "torch>=2.2",
   "transformers>=4.40",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
 ]
 
 [project.optional-dependencies]
