@@ -1,0 +1,7 @@
+test_summary PASS
+test_holm PASS
+test_effect_direction PASS
+test_incomplete_family PASS
+80 actual run records verified by separate prediction-rescoring script.
+GPU training: NOT EXECUTED; no CUDA device or Torch installed.
+VALIDATED: 80 saved predictions independently rescored; test indices match manifests.

@@ -42,7 +42,7 @@ def summarize(rows: list[dict]) -> list[dict]:
     for (dataset, ablation, metric), members in sorted(grouped.items()):
         values = [float(member["value"]) for member in members if member["value"] is not None]
         mean = float(np.mean(values)) if values else None
-        std = float(np.std(values, ddof=1)) if len(values) > 1 else (0.0 if values else None)
+        std = float(np.std(values, ddof=1)) if len(values) > 1 else None
         summary.append(
             {
                 "dataset": dataset,
