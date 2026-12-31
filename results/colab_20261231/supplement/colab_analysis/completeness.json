@@ -1,0 +1,10 @@
+{
+  "complete": false,
+  "expected_ablation_holm_family": 16,
+  "expected_cpu": 80,
+  "expected_cpu_baseline_holm_family": 8,
+  "expected_neural": 200,
+  "external_named_neural_baselines_reproduced": false,
+  "verified_cpu": 40,
+  "verified_neural": 100
+}

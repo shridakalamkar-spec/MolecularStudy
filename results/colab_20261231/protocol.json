@@ -1,0 +1,64 @@
+{
+  "base_config_sha256": "7abc616f2d899eaf4b56b267ffa717ddfd74dbcc58800fd22bb1dc76402c588d",
+  "bundle_sha256": "a242ed20dfb807c88fee5ae1db34fc58a1672a25b8c33d30200ded47cf2d4e47",
+  "checkpoint_id": "DeepChem/ChemBERTa-77M-MLM",
+  "checkpoint_revision": "ed8a5374f2024ec8da53760af91a33fb8f6a15ff",
+  "cpu_controls": [
+    "fingerprint_rf",
+    "fingerprint_extra_trees"
+  ],
+  "cpu_trees": 500,
+  "datasets": [
+    "esol",
+    "freesolv",
+    "bbbp",
+    "clintox"
+  ],
+  "design_version": "colab-ten-seed-v1",
+  "driver_sha256": "8e0e070e489ade366ee37177d71cf2350adff1c3a566598c4392867712cff4ad",
+  "neural_models": [
+    "full",
+    "no_adaptive_fusion",
+    "no_cross_attention",
+    "smiles_only",
+    "graph_only"
+  ],
+  "runtime": {
+    "packages": {
+      "PyYAML": "6.0.5",
+      "huggingface-hub": "0.36.2",
+      "matplotlib": "3.10.0",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "rdkit": "2026.9.3",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3",
+      "tokenizers": "0.22.2",
+      "torch": "2.14.1+cu130",
+      "tqdm": "4.67.3",
+      "transformers": "4.57.6"
+    },
+    "python": "3.13.18",
+    "torch_cuda": "13.0"
+  },
+  "seed_list": [
+    13,
+    21,
+    42,
+    87,
+    100,
+    123,
+    202,
+    340,
+    512,
+    1024
+  ],
+  "source_commit_context": "1c00737d9fbffca91f33871cdd32af0b361b19ce",
+  "split_signatures": {
+    "bbbp": "0a77f765a665521fc2ef8ba8f01de88f2cc059af4d51680afcc1dccf7f860dd0",
+    "clintox": "27c6c08aae19101a0ec3fe64e5500f3589787b85b3d741abed398bff607795d5",
+    "esol": "cace4df7f5a78c39c73ad3583cf3b5df7fab1d32a4ad9ddb753c28d4da06f0d9",
+    "freesolv": "36637a43a19f23985947810ad4d262828c15b6391c4a00e5e52649457c9c66ab"
+  }
+}

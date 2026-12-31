@@ -1,0 +1,141 @@
+dataset,model,seed,task,n_test,rmse,mae
+esol,full,13,measured log solubility in mols per litre,113,1.0602600927779355,0.8199004799918791
+esol,full,21,measured log solubility in mols per litre,113,1.0816595918679188,0.8241439910061592
+esol,full,42,measured log solubility in mols per litre,113,1.1310266639101607,0.8845030023197157
+esol,full,87,measured log solubility in mols per litre,113,1.1423335471208294,0.8973154044520538
+esol,full,100,measured log solubility in mols per litre,113,1.171971404915234,0.8853458858433023
+esol,full,123,measured log solubility in mols per litre,113,1.041888249780565,0.8374227740332089
+esol,full,202,measured log solubility in mols per litre,113,1.164209899599832,0.9013792946275356
+esol,full,340,measured log solubility in mols per litre,113,1.089862429390251,0.8286259753580114
+esol,full,512,measured log solubility in mols per litre,113,1.108464607018377,0.8507004704623096
+esol,full,1024,measured log solubility in mols per litre,113,1.127781059625047,0.8755758884074414
+esol,no_adaptive_fusion,13,measured log solubility in mols per litre,113,1.1042101815706071,0.8395385750758965
+esol,no_adaptive_fusion,21,measured log solubility in mols per litre,113,1.1247997169671686,0.8251392803756536
+esol,no_adaptive_fusion,42,measured log solubility in mols per litre,113,1.0898958125988913,0.8100670905767289
+esol,no_adaptive_fusion,87,measured log solubility in mols per litre,113,1.057062836862897,0.8307043534200803
+esol,no_adaptive_fusion,100,measured log solubility in mols per litre,113,1.1320575450778187,0.8468081957734792
+esol,no_adaptive_fusion,123,measured log solubility in mols per litre,113,1.1258514949079717,0.8674991058301081
+esol,no_adaptive_fusion,202,measured log solubility in mols per litre,113,1.1583308071430458,0.8522767440572513
+esol,no_adaptive_fusion,340,measured log solubility in mols per litre,113,1.0580999238339077,0.802675222335136
+esol,no_adaptive_fusion,512,measured log solubility in mols per litre,113,1.1224105268088889,0.8715777646387572
+esol,no_adaptive_fusion,1024,measured log solubility in mols per litre,113,1.122999479799866,0.8431067590692402
+esol,no_cross_attention,13,measured log solubility in mols per litre,113,1.044686721485286,0.7871852712293642
+esol,no_cross_attention,21,measured log solubility in mols per litre,113,1.1892577656417171,0.895987819286838
+esol,no_cross_attention,42,measured log solubility in mols per litre,113,1.1250183083621086,0.8110999399713711
+esol,no_cross_attention,87,measured log solubility in mols per litre,113,1.1003553734403886,0.8343994664522795
+esol,no_cross_attention,100,measured log solubility in mols per litre,113,1.1533673259564066,0.8749065285762855
+esol,no_cross_attention,123,measured log solubility in mols per litre,113,1.1961420597158747,0.9157722009494241
+esol,no_cross_attention,202,measured log solubility in mols per litre,113,1.117204548362848,0.8667975922601413
+esol,no_cross_attention,340,measured log solubility in mols per litre,113,1.1391388884540588,0.8802486245347335
+esol,no_cross_attention,512,measured log solubility in mols per litre,113,1.150547488755569,0.8758630781574587
+esol,no_cross_attention,1024,measured log solubility in mols per litre,113,1.1542824617792125,0.8877540915149503
+esol,smiles_only,13,measured log solubility in mols per litre,113,0.9255578858264036,0.7403368428349495
+esol,smiles_only,21,measured log solubility in mols per litre,113,0.9578546794365804,0.7797228835061588
+esol,smiles_only,42,measured log solubility in mols per litre,113,0.952078304726822,0.7876165043068143
+esol,smiles_only,87,measured log solubility in mols per litre,113,0.9029982418675809,0.7287485418857726
+esol,smiles_only,100,measured log solubility in mols per litre,113,0.9807412422830567,0.7862357865128897
+esol,smiles_only,123,measured log solubility in mols per litre,113,0.9714034608839918,0.764451262433972
+esol,smiles_only,202,measured log solubility in mols per litre,113,0.9420695848195525,0.7484839636074231
+esol,smiles_only,340,measured log solubility in mols per litre,113,0.9136106962880955,0.7560066517475432
+esol,smiles_only,512,measured log solubility in mols per litre,113,0.9454058691967777,0.7382923636948113
+esol,smiles_only,1024,measured log solubility in mols per litre,113,0.9872524905009878,0.7909068525892443
+esol,graph_only,13,measured log solubility in mols per litre,113,1.1828076118208448,0.9344574004675434
+esol,graph_only,21,measured log solubility in mols per litre,113,1.2069405731502885,0.949579919235105
+esol,graph_only,42,measured log solubility in mols per litre,113,1.2440283233732428,0.9773363285013927
+esol,graph_only,87,measured log solubility in mols per litre,113,1.1912177401479596,0.9434161455230375
+esol,graph_only,100,measured log solubility in mols per litre,113,1.2090508827937,0.9609432284415296
+esol,graph_only,123,measured log solubility in mols per litre,113,1.1979894011119248,0.9499622857676143
+esol,graph_only,202,measured log solubility in mols per litre,113,1.2585982693279374,0.9852931350469589
+esol,graph_only,340,measured log solubility in mols per litre,113,1.2383693276989847,0.9753686384817141
+esol,graph_only,512,measured log solubility in mols per litre,113,1.2582862332004952,0.9593315922317251
+esol,graph_only,1024,measured log solubility in mols per litre,113,1.228499547750991,0.9684496147442708
+esol,fingerprint_rf,13,measured log solubility in mols per litre,113,1.6815070374781156,1.2951354792880476
+esol,fingerprint_rf,21,measured log solubility in mols per litre,113,1.6817046938155107,1.2994794352491497
+esol,fingerprint_rf,42,measured log solubility in mols per litre,113,1.6530431353082828,1.2722692833726552
+esol,fingerprint_rf,87,measured log solubility in mols per litre,113,1.6752586181463964,1.2840731722578242
+esol,fingerprint_rf,100,measured log solubility in mols per litre,113,1.6667974925068143,1.28208081852955
+esol,fingerprint_rf,123,measured log solubility in mols per litre,113,1.6626373119662625,1.2774757716668894
+esol,fingerprint_rf,202,measured log solubility in mols per litre,113,1.6787235402231249,1.2928536340903087
+esol,fingerprint_rf,340,measured log solubility in mols per litre,113,1.6725016433931008,1.2820495959766443
+esol,fingerprint_rf,512,measured log solubility in mols per litre,113,1.6756364505995514,1.28594663858003
+esol,fingerprint_rf,1024,measured log solubility in mols per litre,113,1.67052504167844,1.2865369949150378
+esol,fingerprint_extra_trees,13,measured log solubility in mols per litre,113,1.61654418011702,1.2481762968107153
+esol,fingerprint_extra_trees,21,measured log solubility in mols per litre,113,1.6272933745865783,1.258059773735867
+esol,fingerprint_extra_trees,42,measured log solubility in mols per litre,113,1.642082715699496,1.2599104723541017
+esol,fingerprint_extra_trees,87,measured log solubility in mols per litre,113,1.635724722388127,1.2511271551119214
+esol,fingerprint_extra_trees,100,measured log solubility in mols per litre,113,1.6366889315860353,1.2564359365581432
+esol,fingerprint_extra_trees,123,measured log solubility in mols per litre,113,1.6238556603050145,1.2498529336375122
+esol,fingerprint_extra_trees,202,measured log solubility in mols per litre,113,1.6293411021807835,1.2504834734796708
+esol,fingerprint_extra_trees,340,measured log solubility in mols per litre,113,1.6339733143304338,1.2586536935340822
+esol,fingerprint_extra_trees,512,measured log solubility in mols per litre,113,1.6342689796753302,1.2580146529784089
+esol,fingerprint_extra_trees,1024,measured log solubility in mols per litre,113,1.62995459181109,1.2505853504889086
+freesolv,full,13,expt,65,2.6166499936123295,1.893319646956829
+freesolv,full,21,expt,65,2.270721888889783,1.5899300896204436
+freesolv,full,42,expt,65,2.420025419617577,1.633014776614996
+freesolv,full,87,expt,65,2.4928127846707406,1.7289684634942275
+freesolv,full,100,expt,65,3.049634941132946,2.246229247863476
+freesolv,full,123,expt,65,2.5650027552901187,1.786027256342081
+freesolv,full,202,expt,65,2.5468000954957524,1.7856614124889558
+freesolv,full,340,expt,65,2.357039506869837,1.581461962369772
+freesolv,full,512,expt,65,2.6882377507952544,1.8741123492901142
+freesolv,full,1024,expt,65,2.3005190780907125,1.6225020179381737
+freesolv,no_adaptive_fusion,13,expt,65,2.852058180214138,2.175617223061048
+freesolv,no_adaptive_fusion,21,expt,65,2.8771597351342386,2.15901808486535
+freesolv,no_adaptive_fusion,42,expt,65,2.8193376269069517,2.105917266240487
+freesolv,no_adaptive_fusion,87,expt,65,2.867166388775125,2.1930653645442084
+freesolv,no_adaptive_fusion,100,expt,65,2.8587627976610173,2.179851868519416
+freesolv,no_adaptive_fusion,123,expt,65,2.6962607037233015,2.057375845542321
+freesolv,no_adaptive_fusion,202,expt,65,2.891617909314836,2.194075380609586
+freesolv,no_adaptive_fusion,340,expt,65,2.5621106004349246,1.8798659207729194
+freesolv,no_adaptive_fusion,512,expt,65,2.7116173515265083,2.1396340869940245
+freesolv,no_adaptive_fusion,1024,expt,65,3.0992367085254036,2.329454953395403
+freesolv,no_cross_attention,13,expt,65,2.6383750470246468,1.9283582017971919
+freesolv,no_cross_attention,21,expt,65,2.7504736253321154,2.0895705172648795
+freesolv,no_cross_attention,42,expt,65,2.979195499823833,2.146656505878155
+freesolv,no_cross_attention,87,expt,65,2.7705406087220683,2.0813423006007303
+freesolv,no_cross_attention,100,expt,65,3.0646842777210694,2.3177562814492445
+freesolv,no_cross_attention,123,expt,65,3.0686587955457747,2.3337818384170532
+freesolv,no_cross_attention,202,expt,65,2.844060635499302,2.064964865950438
+freesolv,no_cross_attention,340,expt,65,2.890704234715125,2.2201298860259926
+freesolv,no_cross_attention,512,expt,65,3.0289376154561327,2.2695288378458756
+freesolv,no_cross_attention,1024,expt,65,3.12389520576453,2.3359130820402734
+freesolv,smiles_only,13,expt,65,1.6610715837544168,1.2026939903314298
+freesolv,smiles_only,21,expt,65,1.8077250429315,1.2617557901602525
+freesolv,smiles_only,42,expt,65,1.9943094114425344,1.3610096940627465
+freesolv,smiles_only,87,expt,65,1.9416096542982944,1.3261633946345404
+freesolv,smiles_only,100,expt,65,1.9591439771477768,1.340813595515031
+freesolv,smiles_only,123,expt,65,2.1105541246825843,1.5014065384864808
+freesolv,smiles_only,202,expt,65,1.8169644187797742,1.2652258487848136
+freesolv,smiles_only,340,expt,65,1.7974762571270884,1.2138823756804833
+freesolv,smiles_only,512,expt,65,1.8166669208805228,1.2823634670330928
+freesolv,smiles_only,1024,expt,65,1.861270301034157,1.2795715414560758
+freesolv,graph_only,13,expt,65,2.1612223290023875,1.6804409870734582
+freesolv,graph_only,21,expt,65,1.83346566772111,1.3991887395198528
+freesolv,graph_only,42,expt,65,2.0956497435654136,1.6363531584923083
+freesolv,graph_only,87,expt,65,2.094404858268795,1.6316584963064926
+freesolv,graph_only,100,expt,65,2.128671917552424,1.6482060487453754
+freesolv,graph_only,123,expt,65,2.3322079737685417,1.7950872760552627
+freesolv,graph_only,202,expt,65,2.516313416748696,1.8442112982273102
+freesolv,graph_only,340,expt,65,2.098459831873693,1.6113200646180372
+freesolv,graph_only,512,expt,65,1.939129007127267,1.490619102005775
+freesolv,graph_only,1024,expt,65,2.1964719274299083,1.755098242369982
+freesolv,fingerprint_rf,13,expt,65,4.447114712411735,3.4630639594171106
+freesolv,fingerprint_rf,21,expt,65,4.469698567985081,3.465043793119056
+freesolv,fingerprint_rf,42,expt,65,4.480481901993001,3.4793127597594764
+freesolv,fingerprint_rf,87,expt,65,4.500570779184022,3.502430008764363
+freesolv,fingerprint_rf,100,expt,65,4.426512293073521,3.432559651122362
+freesolv,fingerprint_rf,123,expt,65,4.451108824583925,3.454881058753175
+freesolv,fingerprint_rf,202,expt,65,4.477086027349891,3.4805281520719937
+freesolv,fingerprint_rf,340,expt,65,4.412952319886258,3.4339178243792863
+freesolv,fingerprint_rf,512,expt,65,4.459887368363797,3.4613632444319813
+freesolv,fingerprint_rf,1024,expt,65,4.439980439339431,3.44350932339778
+freesolv,fingerprint_extra_trees,13,expt,65,4.416510800492096,3.4090850923616722
+freesolv,fingerprint_extra_trees,21,expt,65,4.382927258058596,3.392904171407223
+freesolv,fingerprint_extra_trees,42,expt,65,4.41423223475188,3.4196690920634913
+freesolv,fingerprint_extra_trees,87,expt,65,4.409245889067848,3.417134314112136
+freesolv,fingerprint_extra_trees,100,expt,65,4.408505949427497,3.407122169692746
+freesolv,fingerprint_extra_trees,123,expt,65,4.403112022879241,3.4090200148482164
+freesolv,fingerprint_extra_trees,202,expt,65,4.418306398465275,3.418381390095732
+freesolv,fingerprint_extra_trees,340,expt,65,4.425229652321716,3.4187377080867307
+freesolv,fingerprint_extra_trees,512,expt,65,4.383812819485579,3.392527554399676
+freesolv,fingerprint_extra_trees,1024,expt,65,4.386324113814085,3.400739708528869

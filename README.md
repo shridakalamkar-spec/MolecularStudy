@@ -301,3 +301,7 @@ See [REVIEWER_REVISION.md](REVIEWER_REVISION.md) for the new ten-seed runner,
 fingerprint CPU controls, statistical validation and explicit execution limits.
 
 Archived verified CPU results: [results/reviewer_cpu](results/reviewer_cpu/README.md).
+
+### Verified Colab regression experiments (31 December 2026)
+
+[Actual Colab results, archived predictions, statistics and fixed splits](results/colab_20261231/README.md): 140 completed fits (100 neural and 40 fingerprint controls) across ESOL and FreeSolv. The earlier CPU classification results are separate. Neural classification and external neural baseline experiments remain unexecuted. [Protocol-locked Colab notebook and exact source](experiments/colab/README.md).

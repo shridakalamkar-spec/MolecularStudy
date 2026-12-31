@@ -1,0 +1,6 @@
+# Protocol-locked ten-seed Colab workflow
+Open [AMFLM_Ten_Seed_Experiments_Colab.ipynb](AMFLM_Ten_Seed_Experiments_Colab.ipynb) in Colab, select a CUDA GPU runtime, mount Drive and execute the setup cells in order. The notebook embeds the source bundle and driver. Resume only with the same protocol, package lock, checkpoint revision and split manifests; verified completed runs are skipped. If CUDA or the exact environment is unavailable, stop and preserve the existing archive. Do not mix incompatible studies.
+
+The exact source and raw benchmark bundle used by the completed fits is [source_and_data.zip](source_and_data.zip), SHA-256 `a242ed20dfb807c88fee5ae1db34fc58a1672a25b8c33d30200ded47cf2d4e47`. The locked [driver](colab_runner.py) SHA-256 is `8e0e070e489ade366ee37177d71cf2350adff1c3a566598c4392867712cff4ad`. The [executed reviewer configuration](reviewer_config.yaml) and [dependency lock](requirements.lock.txt) are archived. Source commit context: 1c00737d9fbffca91f33871cdd32af0b361b19ce. Checkpoint: DeepChem/ChemBERTa-77M-MLM, revision ed8a5374f2024ec8da53760af91a33fb8f6a15ff.
+
+See [actual result archive](../../results/colab_20261231/README.md) for completion counts and a CPU-only verification command. No additional GPU experiments were executed during this deposit.
